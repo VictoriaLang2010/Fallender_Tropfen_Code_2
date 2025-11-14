@@ -1,0 +1,11 @@
+// Relativer Pfad zum Case
+Pfad = "./Case1"
+// Entwicklerversion
+Entwicklerversion = True
+// Konstante physikalsiche Eigenschaften
+rho_c=1.199
+rho_p=998.207
+mu_c=1.824878e-5
+g=0 -9.81 0
+//Weitere Felder die ausgeschrieben werden sollen
+

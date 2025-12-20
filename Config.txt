@@ -1,11 +1,11 @@
 // Relativer Pfad zum Case
-Pfad = "./Case1"
-// Entwicklerversion
-Entwicklerversion = True
+Pfad=Fallender_Tropfen
+// Entwicklerversion 1(true), 0(false)
+Entwicklerversion=1
 // Konstante physikalsiche Eigenschaften
 rho_c=1.199
 rho_p=998.207
-mu_c=1.824878e-5
-g=0 -9.81 0
-//Weitere Felder die ausgeschrieben werden sollen
+dyn_vis=1.824878e-5
+g=9.81 0 0
+
 

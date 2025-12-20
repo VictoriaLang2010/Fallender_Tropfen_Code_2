@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\tiger\Desktop\Uni\Praktikum Numerik\Fallender_Tropfen_Code\main.cpp(292,16): warning C4267: "=": Konvertierung von "size_t" nach "int", Datenverlust möglich
+  Fallender_Tropfen_Code.vcxproj -> C:\Users\tiger\Desktop\Uni\Praktikum Numerik\Fallender_Tropfen_Code\x64\Debug\Fallender_Tropfen_Code.exe
